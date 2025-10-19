@@ -1,0 +1,6 @@
+[2025-10-19 13:54:21] [INFO] ***************************************
+[2025-10-19 13:54:21] [INFO] Starting SysMonitor Pro Orchestration
+[2025-10-19 13:54:21] [INFO] ***************************************
+[2025-10-19 13:54:21] [INFO] Validating prerequisites (directories, tools)...
+[2025-10-19 13:54:21] [CRITICAL] Required command 'bc' is not installed or not in PATH.
+[2025-10-19 13:54:22] [INFO] Initiating cleanup and script termination with exit code: 1
